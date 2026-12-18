@@ -31,12 +31,12 @@ describe('domain/matcher', () => {
     assert.equal(getPartGroup('Bit'), 'Bits');
     assert.equal(getPartGroup('Fused Bit'), 'Bits');
 
-    assert.equal(getPartImageUrl('Blade', 'Shark Scale'), '/Blade/Shark%20Scale.png');
-    assert.equal(getPartImageUrl('Ratchet', '4-50'), '/Ratchet/4-50.png');
-    assert.equal(getPartImageUrl('Bit', 'Under Flat (UF)'), '/Bit/Under%20Flat%20(UF).png');
+    assert.equal(getPartImageUrl('Blade', 'Shark Scale'), './Blade/Shark%20Scale.png');
+    assert.equal(getPartImageUrl('Ratchet', '4-50'), './Ratchet/4-50.png');
+    assert.equal(getPartImageUrl('Bit', 'Under Flat (UF)'), './Bit/Under%20Flat%20(UF).png');
     assert.equal(
       getPartImageUrl('Blade', "Heaven's Ring"),
-      '/Blade/Heaven%26%23x27%3Bs%20Ring.png',
+      './Blade/Heaven%26%23x27%3Bs%20Ring.png',
     );
   });
 

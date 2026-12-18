@@ -48,7 +48,7 @@ export function getPartImageUrl(category: PartCategory, partName: string): strin
   const folder =
     category === 'Ratchet' ? 'Ratchet' : BIT_CATEGORIES.has(category) ? 'Bit' : 'Blade';
   const filename = SPECIAL_IMAGE_FILENAMES[partName] ?? `${partName}.png`;
-  return `/${folder}/${encodeURIComponent(filename)}`;
+  return `./${folder}/${encodeURIComponent(filename)}`;
 }
 
 /**
